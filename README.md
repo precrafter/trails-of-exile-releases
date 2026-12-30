@@ -1,12 +1,20 @@
 # Trails of Exile
 
-**The Last Descent · v0.9.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**The Ferryman's Toll · v0.10.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.8.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.9.0 and generate a fresh invite.
+**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.9.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.10.0 and generate a fresh invite.
 
-## The Last Descent
+## The Ferryman's Toll
+
+At a boss exit, a teammate whose rescue timer was still running gets up for free. If your timer expired, press **V** to inspect the fee. **N** cancels without revealing a loss. **Y** pays once. The receipt lists the gear you lost. Press **V** to close it or review it again before leaving the exit.
+
+- **The price** is 20% of coins, ore and eligible gear, rounded down separately. If everything rounds to zero, pay one coin, or one ore if you have no coins. With neither, four pieces of gear alone cannot pay for a revival.
+- **The risk** is limited to unsecured gear. Items brought from home and the protected item stay safe. In endless mode only unbanked endless drops can pay the fee. Gear is drawn at random without replacement. With 200 coins, 40 ore and ten eligible pieces, you pay 40 coins, eight ore and two pieces.
+- **Other options** are to wait for an ally to use **Q** at an available shrine, press **Enter** to follow survivors to a later shrine, or leave fallen with **R** and lose unsecured loot. The exit timer keeps running while you review the fee. A party wipe offers no paid revival.
+
+## Endless mode
 
 A standard or trial victory secures each survivor’s equipment, loot and full standard XP. At that point, and after each endless guardian, decide for yourself. **R** extracts. **Enter** continues with your current build. If everyone extracts, the group returns to the hall. Otherwise departing players return to their own halls. Solo decisions have no timer. In co-op the game sends undecided players home after 60 seconds.
 
@@ -103,7 +111,7 @@ Opening a panel leaves the fight running. Close it with **Esc** to move again.
 | Tab | Open the pack during combat |
 | Hold E near an ally | Complete a three-second rescue |
 | Q | Invoke an available shrine as a surviving ally |
-| V then Y or N | Preview and confirm or cancel a paid revival |
+| V then Y or N | Preview and confirm or cancel a revival. Press V again to see the receipt |
 | R at an exit | Extract to the hall or return after a wipe |
 | Enter at an exit | Continue into endless mode or descend another depth |
 | Esc | Close a panel or exit |
