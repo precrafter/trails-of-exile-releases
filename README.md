@@ -1,10 +1,19 @@
 # Trails of Exile
 
-**The Keeper's Ledger · v0.12.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**The Prism Vault · v0.13.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.11.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.12.0 and generate a fresh invite.
+**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.12.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.13.0 and generate a fresh invite.
+
+## The Prism Vault
+
+### Personal gem rewards
+
+- After rooms **4, 12 and 20** in standard and trial expeditions, each player gets three distinct random gems. Each endless camp adds another choice. There is no compatibility filter. Even if all three are unusable, you can keep one.
+- Press **1–3** or click a gem, then **Enter** to keep it. Press **I** to reopen your finds during the run. **Tab** switches between pending rewards and your collection. Your party can keep moving while you decide.
+- Select a kept gem and press **E** to equip or remove it for the run. **Left / Right** picks the skill for Furnace. Free a socket or adjust Focus with **B**. A gem you keep stays in your pack if you disconnect and rejoin.
+- Standard victory secures each chosen gem alongside the two existing boss gems. Endless finds are at risk until you extract alive. A wipe loses unsecured copies, including equipped finds. Only consuming a recovered active gem at home teaches it permanently.
 
 ## The Keeper's Ledger
 
@@ -88,7 +97,7 @@ At home press **M** or select **Workshop / Trade**. Choose a row with the mouse 
 - **2 · Gem collection** — **L** consumes a recovered active gem for the selected character. **E** equips the learned starter. Frost Lance replaces Ember and requires 12 Intelligence. Shield Bash replaces Sunder and needs 12 Strength. Both use Set I. **E** also equips or stores Furnace, a damage support, and Aegis, an armor buff using 30 spare Focus. **I** and **P** share your gear insurance and protection limits.
 - **3 · Direct trade** — Join a private hall before departure. Choose a partner with **Tab**, select a stack, adjust its quantity with **Left / Right** and post with **E**. Check what you give and receive. Both players confirm with **Enter**. Editing either posted offer resets both confirmations. A quantity of zero offers nothing in return. Press **Esc** to cancel before commitment.
 
-A successful standard run adds one blueprint, a fragment, one active gem and one support or buff gem. Learned skills and recipes are permanent. Physical gems brought into a run can be lost. Each character’s first passive refund is free. Later refunds cost 1.15 coins per point, rounded on the total.
+Alongside your chosen gems, a successful standard run adds one blueprint, a fragment, one active gem and one support or buff gem. Learned skills and recipes are permanent. Physical gems brought into a run can be lost. Each character’s first passive refund is free. Later refunds cost 1.15 coins per point, rounded on the total.
 
 - **4 · Pending** — Review your available and reserved quantities. Incoming goods remain unavailable until confirmed.
 
