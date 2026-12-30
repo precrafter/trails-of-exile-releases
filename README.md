@@ -1,16 +1,27 @@
 # Trails of Exile
 
-**The Ember Exchange · v0.6.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**The Seven Oaths · v0.7.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
 **Finish older expeditions before updating.** Settled characters, inventory and plans carry over. Older active checkpoints are incompatible. Everyone in the party needs the same version.
 
-## The Ember Exchange
+## The Seven Oaths
+
+Press **C** in the Lantern Hall. Choose Warrior, Mage, Ranger, Duelist, Monk, Paladin or Outcast with **Up / Down**. Pick one of three independent slots per class with **Left / Right** and press **Enter**. Characters on the same profile share a stash. Each character has its own XP, passives, learned skills and oath.
+
+1. Press **A** to compare the three trials. Win a standard expedition and complete the listed achievement on that character. Older saves need a fresh win because earlier versions recorded victories for the whole stash.
+2. The eligible host presses **Enter** on a trial. Press **R** on the Trials screen to switch back to standard. Ready up again after a change. Anyone can help. Each eligible survivor unlocks that oath. Other survivors keep their trial loot and any existing oath.
+3. At home, compare your unlocks with **A**. Press **L** and confirm with **Y** to pledge permanently or **N** to cancel. You can earn all three unlocks first. Use another character for a different oath.
+4. Open **A** then **P** to spend two points. Earn two more for each of three challenges, up to eight. Use **Up / Down** to choose a row and **Left / Right** to change its depth. **R** discards the draft. **Enter** reviews the price before **Y** saves it.
+
+Your first ascendancy reset is free. Later resets cost one respec stone plus 5% of a typical Normal run's coins per point removed. Five standard fragments make one stone. Each victorious trial survivor has a 10% chance of a whole stone in place of the standard fragment.
+
+## Workshop and trade
 
 At home press **M** or select **Workshop / Trade**. Choose a row with the mouse or arrow keys.
 
-- **1 · Smithy** — Press **L** to learn a recipe with a blank blueprint, **Enter** to craft gear for ore or **S** to sell a piece for ore. Confirm with **Y** or cancel with **N**. All 12 recipes survive a wipe. Five fragments combine into one respec stone for future ascendancies.
+- **1 · Smithy** — Press **L** to learn a recipe with a blank blueprint, **Enter** to craft gear for ore or **S** to sell a piece for ore. Confirm with **Y** or cancel with **N**. All 12 recipes survive a wipe. Five fragments combine into one respec stone.
 - **2 · Gem collection** — **L** consumes a recovered active gem for the selected character. **E** equips the learned starter. Frost Lance replaces Ember and requires 12 Intelligence. Shield Bash replaces Sunder and needs 12 Strength. Both use Set I. **E** also equips or stores Furnace, a damage support, and Aegis, an armor buff using 30 spare Focus. **I** and **P** share your gear insurance and protection limits.
 - **3 · Direct trade** — Join the same hall before departure. Choose a partner with **Tab**, select a stack, adjust its quantity with **Left / Right** and post with **E**. Check what you give and receive. Both players confirm with **Enter**. Editing either posted offer resets both confirmations. A quantity of zero offers nothing in return. Press **Esc** to cancel before commitment.
 
@@ -18,9 +29,21 @@ A successful standard run adds one blueprint, a fragment, one active gem and one
 
 **If an exchange is interrupted**, return to the original host’s hall on the same profiles. Keep the local Saved/Ledger folder. The host records the decision and the PCs hold pending items until it can be checked. Losing host records can block a trade. Full profile rollback or edited files can duplicate items. Use trusted parties and one PC per profile at a time. Local crafting and direct trading require no paid service.
 
-## Try the two characters
+## Choose a class
 
-At home, press **C** to switch characters. Warrior knocks sentries back with Sunder. Mage casts faster and Ember hits a small area. Saves predating the character system assign prior XP to Warrior. Each character has independent XP, passives and starting loadouts. Both share the stash.
+| Class | Starting advantage | Ascendancies |
+|---|---|---|
+| Warrior | Armor and knockback | Juggernaut, Berserker, Warlord |
+| Mage | Faster casting and splash damage | Elementalist, Necromancer, Blood Mage |
+| Ranger | Stronger long-range shots | Marksman, Trapper, Beastmaster |
+| Duelist | Bonus damage for alternating attacks | Gladiator, Blade Dancer, Weapon Master |
+| Monk | Faster movement and frequent dashes | Spirit Walker, Storm Fist, Void Disciple |
+| Paladin | Armor and healing on heavy hits | Crusader, Inquisitor, Divine Guardian |
+| Outcast | Balanced attributes, extra Focus and a central start | Mutant, Soulbinder, Chaos Weaver |
+
+For a first trial, play a Mage. Slay 12 sentries in one standard run and earn a standard victory. Open **A** at home to select the Necromancer trial. Beat Ossian to unlock the oath. After pledging, Soul wake triggers on every twelfth damaging hit.
+
+## Build your character
 
 - **T** opens the 217-node tree. Select a target and press Enter to spend available points and queue the rest. Each character earns up to 100 permanent points.
 - **B** opens skills and Focus. Try **2** for Halo or **3** for Pierce on Ember. Click a buff to toggle it or raise its priority. Each skill draws its own weapon set when cast. Press **Z** in this panel at home to compare builds using the same sequence of offers.
@@ -72,6 +95,6 @@ If everyone disconnects, reopen **Solo** on the same PCs with the original profi
 
 Local play needs no account. The launcher keeps your profile under `%LOCALAPPDATA%\TrailsOfExile\Profile\Saved`, separate from game updates.
 
-**Sync stash** is optional. Install GitHub CLI in Program Files, sign in to github.com and initialize a private personal repository named `trails-of-exile-vault` with a README. Close the game, sync after finishing on one PC and sync before playing on another. The settled stash and both character builds transfer. The repository retains history. Conflicting changes stop the sync. Active runs and pending trades cannot sync. The host’s decision records stay on that PC.
+**Sync stash** is optional. Install GitHub CLI in Program Files, sign in to github.com and initialize a private personal repository named `trails-of-exile-vault` with a README. Close the game, sync after finishing on one PC and sync before playing on another. The settled stash and all character builds transfer. The repository retains history. Conflicting changes stop the sync. Active runs and pending trades cannot sync. The host’s decision records stay on that PC.
 
-See Playtest.txt in the installed folder for the full guide. Ascendancy trials and endless mode are planned for later builds.
+See Playtest.txt in the installed folder for the full guide. Endless mode is planned for later builds.
