@@ -1,10 +1,19 @@
 # Trails of Exile
 
-**The Prism Vault · v0.13.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**The Twin Arsenal · v0.14.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.12.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.13.0 and generate a fresh invite.
+**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.13.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.14.0 and generate a fresh invite.
+
+## The Twin Arsenal
+
+### Skills and weapon sets
+
+- At home, open **B → D**. Pick one of six starting pairs with **1–6** or click a card. **Enter** saves the pair on that character. All seven classes can use any pair once they meet its requirements.
+- Start with Ember and Sunder. Learn Frost Lance or Shield Bash by consuming a recovered gem in **M → 2**. You can pair two rapid skills, two charged skills or one of each.
+- Casting draws the assigned weapon set. In **B**, select a skill and press **A** to change sets for Ember or Sunder. Losing an attribute disables the affected skill until you restore it. **X** swaps mouse buttons while each skill keeps its supports, socket upgrades and weapon assignment.
+- **Furnace** is the current physical support. In **B**, select a skill and press **F** to link or move one copy. A full destination leaves the original link intact. Protection, insurance and the risk of losing an unsecured find stay with the gem.
 
 ## The Prism Vault
 
