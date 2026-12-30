@@ -1,26 +1,40 @@
 # Trails of Exile
 
-**The Sunken Belfry** is a Windows x64 combat playtest. Face the Bellkeeper solo or bring up to five friends. Trade the damage of your charged spell for the freedom to move, dodge the marked ground and revive a teammate before the timer runs out.
+**The Lantern Hall** is a Windows x64 playtest for one to six players. Prepare your gear, choose a passage and fight the Bellkeeper. Bring home your finds, then decide what to risk on the next expedition.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-## Installation
+## First expedition
 
-1. Open **TrailsLauncher.exe**. It checks the signed release index and downloads verified game parts. Reopen it to retry an interrupted download.
-2. Choose **Solo** for a local fight or **Host** to start a private party for up to six players. To **Join**, enter the host's reachable IPv4 address and the code they share with you. Wait for everyone to join before attacking.
-3. Keep the launcher to update both programs. The launcher stores the game and profile separately under `%LOCALAPPDATA%\TrailsOfExile`.
-
-The playtest uses direct UDP connections on port 7777. Play with people you trust. For host migration, every PC needs to be reachable by the other players. If the host exits, stay in the game while the first connected guest takes over. Keep holding **E** through the pause if you're rescuing a teammate. The original host can **Join** on the same PC and profile using the new host's address and original code. Internet routing and firewall rules can affect connectivity.
+1. Open **TrailsLauncher.exe**. It installs the launcher and game in verified parts. Reopen it to resume downloads and receive updates. Windows may show an unknown publisher warning.
+2. Choose **Solo** or **Host**. Friends use **Join** with the host's IPv4 address and room code. Use the same game version. All PCs must be reachable by each other on UDP 7777 for migration. Play with people you trust.
+3. Free basic gear fills empty slots. Guests press **Enter** to ready up. The host presses **Enter** to depart when everyone is ready. Choose a route with **1**, **2** or **3**. A majority wins immediately. At 60 seconds the leading route wins, with random ties.
+4. A victory banks equipment, coins, ore, a blueprint and XP. A wipe or leaving dead loses unsecured loot and gear at risk. Items left at home, insurance returns, the protected item and credited XP stay safe.
 
 | Control | Action |
 | --- | --- |
+| Up / Down and E | Select and cycle equipment at home or equip a find in the pack |
+| I at home | Insure up to two items for 20% of each item's value |
+| P at home or in the pack | Set or change the one free protected item |
+| D at home | Change difficulty as host |
 | WASD and mouse | Move and aim independently |
-| Left mouse | Fire Ember |
-| Hold right mouse | Charge Sunder |
-| F | Switch Fleet Cast on or off |
-| Space | Dash while moving |
-| Hold E near a fallen ally | Revive |
-| R after a win or wipe | Restart the room as host |
-| Esc | Exit |
+| Left click or hold right click | Fire Ember or charge Sunder |
+| F and Space | Toggle Fleet Cast and dash |
+| Tab | Open the pack during combat |
+| Hold E near an ally | Complete a three-second rescue |
+| Q | Invoke an available shrine as a surviving ally |
+| V then Y or N | Preview and confirm or cancel a paid revival |
+| R | Return home as host after the party resolves the run |
+| Esc | Close a panel or exit |
 
-This is a single encounter. The seal is a temporary test reward. This build has no account requirement, public matchmaking or permanent inventory. Windows may warn that the executable has an unknown publisher. Release notes include the launcher's SHA-256 checksum.
+Downed allies with time left revive free on a boss kill. After the timer expires, use a shrine or pay 20% of unsecured loot after victory. Confirming the payment can destroy random new gear. Inspect the preview before accepting.
+
+## Host loss and saves
+
+Stay connected while the first connected guest takes over. Keep holding **E** during a rescue. The original host can rejoin from the same profile using the new address and original code before the party leaves the results screen. If everyone closes the game, the encounter ends. Forfeiting a pending run applies loss rules.
+
+Local play needs no account. The launcher keeps your profile under `%LOCALAPPDATA%\TrailsOfExile\Profile\Saved`, separate from game updates.
+
+**Sync stash** is optional. Install GitHub CLI in Program Files, sign in to github.com and initialize a private personal repository named `trails-of-exile-vault` with a README. Close the game, sync after finishing on one PC and sync before playing on another. Only a finished inventory transfers. The repository retains history. Conflicting changes stop the sync. No active run backups are uploaded.
+
+This build has one route vote and one boss. Matchmaking, trading, crafting and full-party crash recovery are still in development.
