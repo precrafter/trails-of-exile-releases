@@ -1,10 +1,26 @@
 # Trails of Exile
 
-**The Ferryman's Toll · v0.10.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**The Hollow Host · v0.11.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.9.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.10.0 and generate a fresh invite.
+**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.10.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.11.0 and generate a fresh invite.
+
+## The Hollow Host
+
+**Playtest status.** Two- and six-player recovery passed on one Windows PC. Testing on separate PCs across different networks is pending. The public internet directory was unavailable on our test connection. Use a direct invite or a saved host if browsing fails.
+
+### Fight the horde
+
+- Combat floors have grown from 11 × 11 to 17 × 17 tiles. Larger arenas give you space to dodge, kite and regroup. Up to 40 enemies can fight at once.
+- The Bone Court sends eight waves from multiple sides. Watch for fast violet runners and horned brutes with a slower, harder strike. Fire into a packed group to clip nearby enemies, then charge Sunder to break through.
+- The map follows your screen orientation. White marks your position, red and orange mark enemies, and diamonds show allies and objectives. The counter tracks enemies still alive and your own kills.
+
+### Find the party again
+
+- **Join → Public parties → Save host** stores one IPv4 address on this PC. The browser checks it directly on future searches even if the internet directory fails. **Forget** removes it. Private parties still require an invitation.
+- **Next host** marks the backup player. The host prefers a guest who can listen for a game, has a recent combat state and has answered the recovery check. A disconnected guest first checks whether the original host is still playing.
+- **Solo → Resume expedition** uses the original local profile to look for a running party or a newer save. Keep the game open during a transfer. If the group is still playing and automatic recovery cannot find them, use **Join** with the current host’s IPv4 and your original code.
 
 ## The Ferryman's Toll
 
@@ -95,7 +111,7 @@ Opening a panel leaves the fight running. Close it with **Esc** to move again.
 1. Open **TrailsLauncher.exe**. It installs the launcher and game in verified parts. Reopen it to resume downloads and receive updates. The Windows executables lack Authenticode signatures, so Windows may show an unknown publisher warning.
 2. Choose **Solo** or **Host**. To invite friends, enter your reachable IPv4 in Host and use **Copy invite**. Friends choose **Join** and **Paste invite** before departure. Use the same game version.
 3. Free basic gear fills empty slots. Guests press **Enter** to ready up. The host presses **Enter** to depart when everyone is ready. Choose a route with **1**, **2** or **3**. A majority wins immediately. At 60 seconds the leading route wins, with random ties.
-4. In Glass Choir, destroy the violet hearts. In Bone Court, clear five packs. In Procession, follow the moving cyan ring. In Lantern Crossing, fire from inside the circle. At camp, choose upgrades or save them for later. Press **Enter** to continue. In co-op the first ready player starts a 45-second countdown.
+4. In Glass Choir, destroy the violet hearts. In Bone Court, clear eight waves. In Procession, follow the moving cyan ring. In Lantern Crossing, fire from inside the circle. At camp, choose upgrades or save them for later. Press **Enter** to continue. In co-op the first ready player starts a 45-second countdown.
 5. A victory banks equipment, coins, ore, a blueprint and XP. A wipe or leaving dead costs unsecured loot and gear at risk. Items left at home, insurance returns, the protected item and credited XP stay safe.
 
 | Control | Action |
@@ -128,7 +144,7 @@ Play with people you trust. Each PC needs mutually reachable IPv4 over UDP 7777 
 
 ## Host loss and saves
 
-Stay connected while the first connected guest takes over. Keep holding **E** during a rescue. The original host can rejoin from the same profile using the new address and original code until their character extracts or the run ends.
+Stay connected while the designated guest takes over. Keep holding **E** during a rescue. The original host can rejoin from the same profile using the new address and original code until their character extracts or the run ends.
 
 If everyone disconnects, reopen **Solo** on the same PCs with the original profiles within **15 minutes**. Recovery pauses play while looking for a newer local checkpoint for up to 60 seconds within that window. Expiry triggers the normal loss rules on next load. Keep PC clocks accurate. If the party is still playing, use Join. A network partition can split the party.
 
