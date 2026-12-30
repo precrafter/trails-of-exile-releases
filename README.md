@@ -1,12 +1,24 @@
 # Trails of Exile
 
-**Lanterns in the Mist · v0.8.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**The Last Descent · v0.9.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.7.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.8.0 and generate a fresh invite.
+**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.8.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.9.0 and generate a fresh invite.
 
-## Lanterns in the Mist
+## The Last Descent
+
+A standard or trial victory secures each survivor’s equipment, loot and full standard XP. At that point, and after each endless guardian, decide for yourself. **R** extracts. **Enter** continues with your current build. If everyone extracts, the group returns to the hall. Otherwise departing players return to their own halls. Solo decisions have no timer. In co-op the game sends undecided players home after 60 seconds.
+
+- **Choose a danger.** The remaining party votes with **1–3**. Each depth adds a permanent danger and a bonus to coins, ore or both. Bonuses add together. You fight one encounter, reach camp, then face a three-phase guardian. You can extract after the guardian.
+- **Track the risk.** Half your new character XP is safe immediately. Extract to keep the other half and every endless drop. A wipe or leaving dead costs all unbanked rewards from every depth. Hold **B** at a guardian exit to review the items. Gear protection locks when you descend.
+- **Keep building.** Press **L** for new linked pairs. Run XP costs rise by 10% per level. Powers, upgrades and the remaining socket redistribution carry over. Whole respec stones start at 5% per guardian, rising to 15% at depth 11.
+- **Resolve a rescue.** Allies with time on their rescue timer revive automatically. A fallen player can press **V** for a paid revival, follow with **Enter** to wait for a shrine, or leave fallen with **R**. A survivor can use **Q** at an available shrine.
+- **Vote for an offline survivor.** Use **Tab** to cycle absent survivors. **Y** votes to continue and **N** votes to extract. More than half of connected players must vote yes. If everyone leaves, offline survivors extract too. Rejoining before the decision restores personal control.
+
+If the host extracts, wait for the transfer. If nobody can host, the game retries and offers **R** to extract instead. To collect an offline result, use **Join** from the original profile with the original code and the address of a teammate who recorded that exit. They can reopen **Host** on the same PC. Keep the local Ledger folder. There is no cloud delivery of offline rewards.
+
+## Graphics and controls
 
 Press **F8** in the hall or in combat to change graphics on your own PC. The game remembers your choice.
 
@@ -20,7 +32,7 @@ Look for the gold chevrons around your feet. The **YOU** marker stays above your
 
 The Windows build uses DirectX 12 and Shader Model 6. The launcher downloads six game parts. You can resume an interrupted installation by reopening it.
 
-### Windows playtest results
+### Previous graphics measurements from v0.8.0
 
 On one RTX 4090 at 3440 × 1440, Balanced averaged 190 fps solo, 162 fps hosting six and 196 fps as a guest. On the host, 151 of 1,940 frames took longer than the 8.33 ms budget for 120 fps. These were uncapped 12-second samples of a scripted boss fight in a packaged development build with one rendered view and local peers. The released game defaults to a 144 fps limit. The 1080p target on an RTX 3060 and play across six separate PCs remain unverified.
 
@@ -65,18 +77,18 @@ For a first trial, play a Mage. Slay 12 sentries in one standard run and earn a 
 
 - **T** opens the 217-node tree. Select a target and press Enter to spend available points and queue the rest. Each character earns up to 100 permanent points.
 - **B** opens skills and Focus. Try **2** for Halo or **3** for Pierce on Ember. Click a buff to toggle it or raise its priority. Each skill draws its own weapon set when cast. Press **Z** in this panel at home to compare builds using the same sequence of offers.
-- **L** opens run levels at camp or during a vote. Each room earns one linked pair. Major powers appear at levels 2, 7, 12, 17 and 22. Choose with **1–3** and lock with **Enter**. A power guarantees an offer on its new branch next level. Use **R** to reroll the three powers, twice per run.
+- **L** opens run levels at camp or during a vote. Each standard room earns one linked pair. Major powers appear at levels 2, 7, 12, 17 and 22. Choose with **1–3** and lock with **Enter**. A power guarantees an offer on its new branch next level. Use **R** to reroll the three powers, twice per run.
 - At levels 5, 10, 15 and 20, open **B** and use **G** to add a socket. At camp use **R** here for one redistribution. The practice support pool is reusable. Temporary choices and extra sockets reset at home.
 
 Opening a panel leaves the fight running. Close it with **Esc** to move again.
 
 ## First expedition
 
-1. Open **TrailsLauncher.exe**. It installs the launcher and game in verified parts. Reopen it to resume downloads and receive updates. Windows may show an unknown publisher warning.
+1. Open **TrailsLauncher.exe**. It installs the launcher and game in verified parts. Reopen it to resume downloads and receive updates. The Windows executables lack Authenticode signatures, so Windows may show an unknown publisher warning.
 2. Choose **Solo** or **Host**. To invite friends, enter your reachable IPv4 in Host and use **Copy invite**. Friends choose **Join** and **Paste invite** before departure. Use the same game version.
 3. Free basic gear fills empty slots. Guests press **Enter** to ready up. The host presses **Enter** to depart when everyone is ready. Choose a route with **1**, **2** or **3**. A majority wins immediately. At 60 seconds the leading route wins, with random ties.
 4. In Glass Choir, destroy the violet hearts. In Bone Court, clear five packs. In Procession, follow the moving cyan ring. In Lantern Crossing, fire from inside the circle. At camp, choose upgrades or save them for later. Press **Enter** to continue. In co-op the first ready player starts a 45-second countdown.
-5. A victory banks equipment, coins, ore, a blueprint and XP. A wipe or leaving dead loses unsecured loot and gear at risk. Items left at home, insurance returns, the protected item and credited XP stay safe.
+5. A victory banks equipment, coins, ore, a blueprint and XP. A wipe or leaving dead costs unsecured loot and gear at risk. Items left at home, insurance returns, the protected item and credited XP stay safe.
 
 | Control | Action |
 | --- | --- |
@@ -92,7 +104,8 @@ Opening a panel leaves the fight running. Close it with **Esc** to move again.
 | Hold E near an ally | Complete a three-second rescue |
 | Q | Invoke an available shrine as a surviving ally |
 | V then Y or N | Preview and confirm or cancel a paid revival |
-| R | Return home as host after the party resolves the run |
+| R at an exit | Extract to the hall or return after a wipe |
+| Enter at an exit | Continue into endless mode or descend another depth |
 | Esc | Close a panel or exit |
 
 Downed allies with time left revive free on a boss kill. After the timer expires, use a shrine or pay 20% of unsecured loot after victory. Confirming the payment can destroy random new gear. Inspect the preview before accepting.
@@ -107,7 +120,7 @@ Play with people you trust. Each PC needs mutually reachable IPv4 over UDP 7777 
 
 ## Host loss and saves
 
-Stay connected while the first connected guest takes over. Keep holding **E** during a rescue. The original host can rejoin from the same profile using the new address and original code before the party leaves the results screen.
+Stay connected while the first connected guest takes over. Keep holding **E** during a rescue. The original host can rejoin from the same profile using the new address and original code until their character extracts or the run ends.
 
 If everyone disconnects, reopen **Solo** on the same PCs with the original profiles within **15 minutes**. Recovery pauses play while looking for a newer local checkpoint for up to 60 seconds within that window. Expiry triggers the normal loss rules on next load. Keep PC clocks accurate. If the party is still playing, use Join. A network partition can split the party.
 
@@ -115,4 +128,4 @@ Local play needs no account. The launcher keeps your profile under `%LOCALAPPDAT
 
 **Sync stash** is optional. Install GitHub CLI in Program Files, sign in to github.com and initialize a private personal repository named `trails-of-exile-vault` with a README. Close the game, sync after finishing on one PC and sync before playing on another. The settled stash and all character builds transfer. The repository retains history. Conflicting changes stop the sync. Active runs and pending trades cannot sync. The host’s decision records stay on that PC.
 
-See Playtest.txt in the installed folder for the full guide. Endless mode is planned for later builds.
+See Playtest.txt in the installed folder for the full guide.
