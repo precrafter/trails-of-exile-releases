@@ -1,16 +1,34 @@
 # Trails of Exile
 
-**The Seven Oaths · v0.7.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**Lanterns in the Mist · v0.8.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish older expeditions before updating.** Settled characters, inventory and plans carry over. Older active checkpoints are incompatible. Everyone in the party needs the same version.
+**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.7.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.8.0 and generate a fresh invite.
+
+## Lanterns in the Mist
+
+Press **F8** in the hall or in combat to change graphics on your own PC. The game remembers your choice.
+
+| Preset | What changes |
+|---|---|
+| Light | 75% rendering resolution per axis, simpler shadows and no flying stone fragments |
+| Balanced | Full resolution, distance fog and moderate debris. This is the default. |
+| Cinematic | Full resolution, volumetric fog, Lumen lighting on supported systems and more fragments |
+
+Look for the gold chevrons around your feet. The **YOU** marker stays above your character. Orange circles warn of incoming attacks. Ally effects dim during a warning. The red gem tracks vitality and the blue gem tracks reserved Focus.
+
+The Windows build uses DirectX 12 and Shader Model 6. The launcher downloads six game parts. You can resume an interrupted installation by reopening it.
+
+### Windows playtest results
+
+On one RTX 4090 at 3440 × 1440, Balanced averaged 190 fps solo, 162 fps hosting six and 196 fps as a guest. On the host, 151 of 1,940 frames took longer than the 8.33 ms budget for 120 fps. These were uncapped 12-second samples of a scripted boss fight in a packaged development build with one rendered view and local peers. The released game defaults to a 144 fps limit. The 1080p target on an RTX 3060 and play across six separate PCs remain unverified.
 
 ## The Seven Oaths
 
 Press **C** in the Lantern Hall. Choose Warrior, Mage, Ranger, Duelist, Monk, Paladin or Outcast with **Up / Down**. Pick one of three independent slots per class with **Left / Right** and press **Enter**. Characters on the same profile share a stash. Each character has its own XP, passives, learned skills and oath.
 
-1. Press **A** to compare the three trials. Win a standard expedition and complete the listed achievement on that character. Older saves need a fresh win because earlier versions recorded victories for the whole stash.
+1. Press **A** to compare the three trials. Win a standard expedition and complete the listed achievement on that character. Saves from before v0.7.0 need a fresh win because earlier versions recorded victories for the whole stash.
 2. The eligible host presses **Enter** on a trial. Press **R** on the Trials screen to switch back to standard. Ready up again after a change. Anyone can help. Each eligible survivor unlocks that oath. Other survivors keep their trial loot and any existing oath.
 3. At home, compare your unlocks with **A**. Press **L** and confirm with **Y** to pledge permanently or **N** to cancel. You can earn all three unlocks first. Use another character for a different oath.
 4. Open **A** then **P** to spend two points. Earn two more for each of three challenges, up to eight. Use **Up / Down** to choose a row and **Left / Right** to change its depth. **R** discards the draft. **Enter** reviews the price before **Y** saves it.
