@@ -1,10 +1,20 @@
 # Trails of Exile
 
-**The Twin Arsenal · v0.14.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**The Living Wheel · v0.15.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 36 min 44 s to 39 min 31 s including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.13.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.14.0 and generate a fresh invite.
+**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.14.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.15.0 and generate a fresh invite.
+
+## The Living Wheel
+
+### Passive branches
+
+- Open **L** at camp or during a vote. Follow the line from your permanent tree to preview each linked pair. Press **1–3** or click a card, then **Enter** to commit both points. Each branch spans five levels.
+- At levels **2, 7, 12, 17 and 22**, pick a major power after your pair. Use **Left / Right** or click a skill to choose which one changes. **R** replaces all three powers, twice per run.
+- Your next offer marks the pair that strengthens that skill. For example, Tailwind cuts dash recovery by 0.10 seconds on hit. Take its marked pair to raise that to 0.18 seconds, or choose another pair and keep the original effect.
+- Press **T** during a run and use **Left / Right** to review branches. Powers follow the skill when you swap mouse buttons. Stowing the skill pauses its special effect. The stat bonus stays active. Returning home clears run branches and powers.
+- Bone Court now sends **eleven waves** from several directions. The cap of 40 active enemies stays the same.
 
 ## The Twin Arsenal
 
@@ -40,7 +50,7 @@
 ### Fight the horde
 
 - Combat floors have grown from 11 × 11 to 17 × 17 tiles. Larger arenas give you space to dodge, kite and regroup. Up to 40 enemies can fight at once.
-- The Bone Court sends eight waves from multiple sides. Watch for fast violet runners and horned brutes with a slower, harder strike. Fire into a packed group to clip nearby enemies, then charge Sunder to break through.
+- The Bone Court sends eleven waves from multiple sides. Watch for fast violet runners and horned brutes with a slower, harder strike. Fire into a packed group to clip nearby enemies, then charge Sunder to break through.
 - The map follows your screen orientation. White marks your position, red and orange mark enemies, and diamonds show allies and objectives. The counter tracks enemies still alive and your own kills.
 
 ### Find the party again
@@ -128,9 +138,9 @@ For a first trial, play a Mage. Slay 12 sentries in one standard run and earn a 
 
 ## Build your character
 
-- **T** opens the 217-node tree. Select a target and press Enter to spend available points and queue the rest. Each character earns up to 100 permanent points.
+- At home, **T** opens the 217-node tree. Select a target and press Enter to spend available points and queue the rest. Each character earns up to 100 permanent points.
 - **B** opens skills and Focus. Try **2** for Halo or **3** for Pierce on Ember. Click a buff to toggle it or raise its priority. Each skill draws its own weapon set when cast. Press **Z** in this panel at home to compare builds using the same sequence of offers.
-- **L** opens run levels at camp or during a vote. Each standard room earns one linked pair. Major powers appear at levels 2, 7, 12, 17 and 22. Choose with **1–3** and lock with **Enter**. A power guarantees an offer on its new branch next level. Use **R** to reroll the three powers, twice per run.
+- **L** opens run levels at camp or during a vote. Each standard room earns one linked pair. Major powers appear at levels 2, 7, 12, 17 and 22. Pick the target skill with **Left / Right**, choose a power with **1–3** and lock with **Enter**. The next marked pair upgrades the effect on that skill. Use **R** to reroll the three powers, twice per run.
 - At levels 5, 10, 15 and 20, open **B** and use **G** to add a socket. At camp use **R** here for one redistribution. The practice support pool is reusable. Temporary choices and extra sockets reset at home.
 
 Opening a panel leaves the fight running. Close it with **Esc** to move again.
@@ -140,7 +150,7 @@ Opening a panel leaves the fight running. Close it with **Esc** to move again.
 1. Open **TrailsLauncher.exe**. It installs the launcher and game in verified parts. Reopen it to resume downloads and receive updates. The Windows executables lack Authenticode signatures, so Windows may show an unknown publisher warning.
 2. Choose **Solo** or **Host**. To invite friends, enter your reachable IPv4 in Host and use **Copy invite**. Friends choose **Join** and **Paste invite** before departure. Use the same game version.
 3. Free basic gear fills empty slots. Guests press **Enter** to ready up. The host presses **Enter** to depart when everyone is ready. Choose a route with **1**, **2** or **3**. A majority wins immediately. At 60 seconds the leading route wins, with random ties.
-4. In Glass Choir, destroy the violet hearts. In Bone Court, clear eight waves. In Procession, follow the moving cyan ring. In Lantern Crossing, fire from inside the circle. At camp, choose upgrades or save them for later. Press **Enter** to continue. In co-op the first ready player starts a 45-second countdown.
+4. In Glass Choir, destroy the violet hearts. In Bone Court, clear eleven waves. In Procession, follow the moving cyan ring. In Lantern Crossing, fire from inside the circle. At camp, choose upgrades or save them for later. Press **Enter** to continue. In co-op the first ready player starts a 45-second countdown.
 5. A victory banks equipment, coins, ore, a blueprint and XP. A wipe or leaving dead costs unsecured loot and gear at risk. Items left at home, insurance returns, the protected item and credited XP stay safe.
 
 | Control | Action |
