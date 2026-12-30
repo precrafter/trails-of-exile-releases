@@ -1,10 +1,19 @@
 # Trails of Exile
 
-**The Hollow Host · v0.11.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
+**The Keeper's Ledger · v0.12.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 37–40 minutes including votes and upgrades.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.10.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.11.0 and generate a fresh invite.
+**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.11.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.12.0 and generate a fresh invite.
+
+## The Keeper's Ledger
+
+### Trading in the Lantern Hall
+
+- **M → 3** opens direct trade. Gifts and exchanges require an unlisted party where everyone joined by private invitation or code. If a guest joined through the public browser, they need to leave and rejoin privately. You can still play together in public parties.
+- **M → 4** shows each pending trade. Offer four of ten ore and the other six are still yours to craft with or trade. Incoming goods become available when the host confirms the exchange. You can start another expedition while you wait.
+- Rejoin the original host with the same profiles. A recorded decision applies once, even during another expedition. A timeout keeps the offer pending. In the original private hall, select the offer with **Up / Down** and press **X** to withdraw it if the host has yet to decide.
+- Keep **Saved/Ledger** on every PC. Losing the original host’s records can leave a trade unresolved. Restoring an entire old profile can duplicate goods. Trade with people you trust and use one PC per profile at a time.
 
 ## The Hollow Host
 
@@ -77,9 +86,11 @@ At home press **M** or select **Workshop / Trade**. Choose a row with the mouse 
 
 - **1 · Smithy** — Press **L** to learn a recipe with a blank blueprint, **Enter** to craft gear for ore or **S** to sell a piece for ore. Confirm with **Y** or cancel with **N**. All 12 recipes survive a wipe. Five fragments combine into one respec stone.
 - **2 · Gem collection** — **L** consumes a recovered active gem for the selected character. **E** equips the learned starter. Frost Lance replaces Ember and requires 12 Intelligence. Shield Bash replaces Sunder and needs 12 Strength. Both use Set I. **E** also equips or stores Furnace, a damage support, and Aegis, an armor buff using 30 spare Focus. **I** and **P** share your gear insurance and protection limits.
-- **3 · Direct trade** — Join the same hall before departure. Choose a partner with **Tab**, select a stack, adjust its quantity with **Left / Right** and post with **E**. Check what you give and receive. Both players confirm with **Enter**. Editing either posted offer resets both confirmations. A quantity of zero offers nothing in return. Press **Esc** to cancel before commitment.
+- **3 · Direct trade** — Join a private hall before departure. Choose a partner with **Tab**, select a stack, adjust its quantity with **Left / Right** and post with **E**. Check what you give and receive. Both players confirm with **Enter**. Editing either posted offer resets both confirmations. A quantity of zero offers nothing in return. Press **Esc** to cancel before commitment.
 
 A successful standard run adds one blueprint, a fragment, one active gem and one support or buff gem. Learned skills and recipes are permanent. Physical gems brought into a run can be lost. Each character’s first passive refund is free. Later refunds cost 1.15 coins per point, rounded on the total.
+
+- **4 · Pending** — Review your available and reserved quantities. Incoming goods remain unavailable until confirmed.
 
 **If an exchange is interrupted**, return to the original host’s hall on the same profiles. Keep the local Saved/Ledger folder. The host records the decision and the PCs hold pending items until it can be checked. Losing host records can block a trade. Full profile rollback or edited files can duplicate items. Use trusted parties and one PC per profile at a time. Local crafting and direct trading require no paid service.
 
