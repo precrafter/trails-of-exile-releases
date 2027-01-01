@@ -1,12 +1,25 @@
 # Trails of Exile
 
-**The Six Gates · v0.16.0** is a Windows x64 playtest for one to six players. Vote at six forks, clear 25 rooms and face the Bellkeeper. Allow about 40 minutes for a standard run.
+**The Shattered Spans · v0.17.0** is a Windows x64 playtest for one to six players. Vote at six forks, clear 25 rooms and face the Bellkeeper. Allow about 40 minutes for a standard run.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs before updating.** Settled v0.15.5 profiles carry over. Active checkpoints are incompatible. Everyone needs v0.16.0 and a fresh invitation.
+**Finish active runs before updating.** Settled v0.16.0 profiles carry over. Active checkpoints are incompatible. Everyone needs v0.17.0 and a fresh invitation.
 
-## The Six Gates
+## The Shattered Spans
+
+### Reading the ruins
+
+A horde is bearing down on the bridge. Hold the crossing with a piercing shot, or take the second bridge and flank it. The room name and minimap show where the paths meet.
+
+- **Split Causeway** has long side lanes. Change banks before the sentries surround you.
+- **Lantern Court** has four bridges to the central island. Loop around the rim to reach a downed ally.
+- **Fallen Choir** has staggered crossings. Check the next turn before dashing.
+- **Windrose** has outer shortcuts between the four wings.
+
+**Amber marks a bridge. Blue marks a wardstone.** Stand inside the blue ring to take 35% less damage from bell blasts, including mirrored strikes and trial hazards. The minimap confirms when cover is active. It offers no protection from sentry attacks. Shots can cross gaps and pass over low cover. Dashes, pulls and knockback stop at solid obstacles and open edges.
+
+Each ruin has four orientations. The party shares one layout across a room's phases, including after a host change or reconnect. These layouts also appear in trials and endless. With one connected fighter alive, newly spawned sentries have 12% less health to allow for longer approaches. Wave sizes are unchanged.
 
 ### Six forks and five events
 
