@@ -1,12 +1,20 @@
 # Trails of Exile
 
-**The Shattered Spans · v0.17.0** is a Windows x64 playtest for one to six players. Vote at six forks, clear 25 rooms and face the Bellkeeper. Allow about 40 minutes for a standard run.
+**Oaths in Flame · v0.18.0** is a Windows x64 playtest for one to six players. Vote at six forks, clear 25 rooms and face the Bellkeeper. Allow about 40 minutes for a standard run.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs before updating.** Settled v0.16.0 profiles carry over. Active checkpoints are incompatible. Everyone needs v0.17.0 and a fresh invitation.
+**Finish active runs before updating.** Settled v0.17.0 profiles carry over. Active checkpoints are incompatible. Everyone needs v0.18.0 and a fresh invitation.
 
-## The Shattered Spans
+## Oaths in Flame
+
+### Classes and trials
+
+Press **A** in the Lantern Hall to review the three oaths for your class. Complete a standard run and the listed feat to host a trial. A qualified win unlocks that oath. You choose whether to pledge at home. Helpers earn the trial loot without unlocking the oath. Clearing an unlocked trial again grants loot and keeps your pledge.
+
+**Read the attack before you dash.** The warning shows the guardian's attack name, time left and a tip for its shape. Gold outlines mark blasts touching you. Mint arrows point toward a nearby gap when there is a clear straight route. The destination only accounts for the marked attack. Watch for sentries and allow time to move.
+
+**Watch the meter beneath your skills.** Each damaging cast advances your pledged art. The meter lights up when the art fires. The same Ember can trigger a Warrior's Aftershock, a Mage's Soul wake or a Monk's Afterimage depending on your pledge. All 21 arts have distinct combat effects.
 
 ### Reading the ruins
 
