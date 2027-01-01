@@ -1,10 +1,41 @@
 # Trails of Exile
 
-**The Living Wheel · v0.15.0** is a Windows x64 playtest for one to six players. Vote on six routes, clear 25 rooms and defeat the Bellkeeper in three phases. Allow about 40 minutes. Scripted runs took 36 min 44 s to 39 min 31 s including votes and upgrades.
+**The Six Gates · v0.16.0** is a Windows x64 playtest for one to six players. Vote at six forks, clear 25 rooms and face the Bellkeeper. Allow about 40 minutes for a standard run.
 
 [Download the Windows launcher](https://github.com/precrafter/trails-of-exile-releases/releases/latest/download/TrailsLauncher.exe) · [All releases and checksums](https://github.com/precrafter/trails-of-exile-releases/releases)
 
-**Finish active runs and trades before updating.** Older active checkpoints are incompatible. Settled v0.14.0 characters, pledges, inventory and recipes carry over. Update everyone to v0.15.0 and generate a fresh invite.
+**Finish active runs before updating.** Settled v0.15.5 profiles carry over. Active checkpoints are incompatible. Everyone needs v0.16.0 and a fresh invitation.
+
+## The Six Gates
+
+### Six forks and five events
+
+Each fork offers three different events. Press **1–3** or click a route. A majority decides immediately. After 60 seconds the most votes win, with a random draw for ties. A stop comes before the sector's battles. Every route still has 25 levels. Clearing all six sectors gives you 8% more damage in the final standard or trial battle.
+
+| Route | What happens |
+|---|---|
+| The Tollhouse | Gain 15 base coins. Buy armor for 8 coins, Focus for 10 or life leech for 12. You can also save your coins for victory. |
+| Ashen Forge | Choose one of three random gems for this run. Press **I** after the stop to equip it. Deal 20% more damage this sector. |
+| Cinder Mine | Gain 6 base ore. Sentries hit 25% harder with 20% shorter windups in this sector's rooms. |
+| Silent Chapel | Gain 15 Focus and choose extra speed, armor or life leech for the sector. |
+| Moonwell | Living heroes heal to full and take 25% less damage for the sector. |
+
+At a merchant, forge or chapel, **1–3** previews your personal choice, **Enter** confirms and **Space** passes. A party gets 30 seconds. Unanswered offers pass for free. Solo players can take their time. Purchases and forge gems last through endless and expire at home. Room 4, 12 and 20 gem rewards still go home on victory.
+
+### Trading and saves
+
+- Use **Verify play and trades** before a solo or co-op run to earn transferable items. The production service checks room reports and records trade decisions. Offline rewards and existing personal items remain available for play.
+- For outstanding v0.15.3 trades, choose **Finish v0.15.3 offers** with the original GitHub vault and rejoin the original host before connecting to the new service.
+- Keep a private backup of your production trade key. Use that same key when changing PCs. The production service in Frankfurt stores inventory, character progress, reservations and trade decisions. Verification sends combat and objective summaries. New trades do not require a GitHub account.
+- If your profile falls behind its online checkpoint, review the recovery prompt carefully. Recovery saves a local backup first. Offline progress after the checkpoint can be lost. Cancel to stay offline.
+- The R4 test launcher has its own service, key and Playtest folder. Its test rewards do not transfer.
+
+### Menus and controls
+
+- The launcher, Lantern Hall, Workshop, skills, character roster and expedition menus have new artwork, clearer prompts and visible selection states.
+- **Tab** in the Hall shows all six seats, readiness, the current host and next host. **B → D** opens starting skills. **T** opens the wheel. Use the arrow keys and **Home** to navigate it.
+- At a gem reward, choose with **1–3**, then **Enter** to keep it. In combat, **Tab** shows equipment comparisons beside the play area.
+- **Esc** closes the current panel. At the root it asks before quitting. Press **Y** to exit or **Esc** to stay.
 
 ## The Living Wheel
 
@@ -41,7 +72,7 @@
 - **M → 3** opens direct trade. Gifts and exchanges require an unlisted party where everyone joined by private invitation or code. If a guest joined through the public browser, they need to leave and rejoin privately. You can still play together in public parties.
 - **M → 4** shows each pending trade. Offer four of ten ore and the other six are still yours to craft with or trade. Incoming goods become available when the host confirms the exchange. You can start another expedition while you wait.
 - Rejoin the original host with the same profiles. A recorded decision applies once, even during another expedition. A timeout keeps the offer pending. In the original private hall, select the offer with **Up / Down** and press **X** to withdraw it if the host has yet to decide.
-- Keep **Saved/Ledger** on every PC. Losing the original host’s records can leave a trade unresolved. Restoring an entire old profile can duplicate goods. Trade with people you trust and use one PC per profile at a time.
+- Keep **Saved/Ledger**, **Profile.TradeHistory** and a private backup of your production trade key. Use one PC per profile at a time.
 
 ## The Hollow Host
 
@@ -120,7 +151,7 @@ Alongside your chosen gems, a successful standard run adds one blueprint, a frag
 
 - **4 · Pending** — Review your available and reserved quantities. Incoming goods remain unavailable until confirmed.
 
-**If an exchange is interrupted**, return to the original host’s hall on the same profiles. Keep the local Saved/Ledger folder. The host records the decision and the PCs hold pending items until it can be checked. Losing host records can block a trade. Full profile rollback or edited files can duplicate items. Use trusted parties and one PC per profile at a time. Local crafting and direct trading require no paid service.
+Rejoin the original host for interrupted trades. For new exchanges the host needs the same trade key, even on a replacement PC. Offers from v0.15.3 use the original GitHub vault. Earlier offers use the old local host profile. Keep the Ledger and Profile.TradeHistory folders. A stale offline copy can show old balances. Before exchanging items online, recover the latest trade checkpoint when prompted. Recovery backs up your local inventory first. Offline progress since the checkpoint can be lost. Only use one active PC per profile.
 
 ## Choose a class
 
